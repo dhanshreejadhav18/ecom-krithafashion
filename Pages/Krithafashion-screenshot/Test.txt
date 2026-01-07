@@ -1,0 +1,26 @@
+Testing Approach
+1.Manual Testing
+Manual testing is a process where test cases are executed manually by the tester without the use of
+any automation tools. It is particularly useful when testing smaller applications or systems that don’t
+require complex automation. The tester performs all steps manually, checks the results, and ensures
+that the software behaves as expected.
+Key Points about Manual Testing:
+1.Test Execution by Human: Testers run test cases manually by following specific steps and
+scenarios to ensure the system is functioning as intended.
+2.No Automation Tools: Unlike automated testing, no software tools are used to perform the test.
+Everything is done by a human.
+3.Used for Exploration: Manual testing is great for exploratory testing where the tester tries
+different things to identify potential issues.
+2.Unit Testing
+Unit testing is a type of software testing where individual components or units of the software are
+tested in isolation to ensure that each part of the program performs as expected. It typically involves
+testing a single function or module, which is the smallest testable part of the system.
+Key Points about Unit Testing:
+1.Focus on Small Units: Unit tests focus on verifying the functionality of the smallest parts of the
+system, such as functions, methods, or classes.
+2.Isolated Testing: Each unit test is run in isolation, ensuring that the component being tested is
+functioning independently of others.
+3.Test Cases: Unit tests usually include test cases to check edge cases, expected values, and error
+conditions.
+4.Early Detection of Issues: Unit testing is often performed during the development process and
+helps in identifying bugs early before the system is fully integrated
